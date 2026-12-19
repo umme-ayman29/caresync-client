@@ -1,8 +1,17 @@
+import Hero from "@/components/home/Hero";
+import FeaturedDoctors from "@/components/home/FeaturedDoctors";
+import DepartmentsSection from "@/components/home/DepartmentsSection";
+import HowItWorks from "@/components/home/HowItWorks";
+import TrustSection from "@/components/home/TrustSection";
+
 export default function HomePage() {
   return (
-    <section className="mx-auto max-w-7xl px-4 py-20 text-center">
-      <h1 className="text-4xl font-bold text-slate-900">CareSync</h1>
-      <p className="mt-3 text-slate-600">Home page coming soon.</p>
-    </section>
+    <>
+      <Hero />
+      <FeaturedDoctors />
+      <DepartmentsSection />
+      <HowItWorks />
+      <TrustSection />
+    </>
   );
 }
